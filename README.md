@@ -1,3 +1,5 @@
+![Yurizono Seia (GL) wallpaper preview](assets/loading.jpg)
+
 # Yurizono Seia (GL)
 
 A Blue Archive web wallpaper for Wallpaper Engine.
